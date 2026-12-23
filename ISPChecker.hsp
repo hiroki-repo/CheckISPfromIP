@@ -67,7 +67,7 @@ if peek(receivedata,0)=45 & peek(receivedata,1)=138 & (peek(receivedata,2)>=173 
 if peek(receivedata,0)=49 & (peek(receivedata,1)>=96 & peek(receivedata,1)<=111){ispname="NTT DOCOMO,Inc."}
 if peek(receivedata,0)=53{ispname="Mercedes-Benz Group AG"}
 if peek(receivedata,0)=55{ispname="DoD Network Information Center"}
-if peek(receivedata,0)=58 & (peek(receivedata,1)>=156 & peek(receivedata,1)<=159){if peek(receivedata,1)=156 & peek(receivedata,2)=102 & (peek(receivedata,3)>=144 & peek(receivedata,3)<=159) {ispname="Gocaine Online Plainel Network(ARTERIA Networks Corporation)"}else{ispname="ARTERIA Networks Corporation"}}
+if peek(receivedata,0)=58 & (peek(receivedata,1)>=156 & peek(receivedata,1)<=159){if peek(receivedata,1)=156 & peek(receivedata,2)=103 & (peek(receivedata,3)>=144 & peek(receivedata,3)<=159) {ispname="Gocaine Online Plainel Network(ARTERIA Networks Corporation)"}else{ispname="ARTERIA Networks Corporation"}}
 if peek(receivedata,0)=59 & (peek(receivedata,1)>=128 & peek(receivedata,1)<=143){ispname="KDDI Corporation"}
 if peek(receivedata,0)=60 & (peek(receivedata,1)>=32 & peek(receivedata,1)<=47){ispname="NTT Communications Corporation"}
 if peek(receivedata,0)=61 & peek(receivedata,1)=205 & peek(receivedata,2)=16 & (peek(receivedata,3)>=32 & peek(receivedata,3)<=255){ispname="Japan Agency for Local Authority Information Systems"}
